@@ -1,4 +1,4 @@
-FROM ibm-semeru-runtimes:open-21.0.13.0-jre-noble
+FROM ibm-semeru-runtimes:open-21.0.13.10-jre-noble
 
 # Apply available Ubuntu security updates on top of the Java runtime image.
 RUN apt-get update \
